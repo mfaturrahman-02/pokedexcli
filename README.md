@@ -63,9 +63,9 @@ go test -v ./...
 - [x] Loop REPL dengan `bufio.Scanner`
 - [x] Registry command `getCommands()` dan struct `cliCommand`
 - [x] Command `help` dan `exit`
-- [ ] Integrasi PokeAPI (HTTP client)
-- [ ] Command `map` dan `mapb` untuk menelusuri location areas
-- [ ] Command `explore` untuk melihat Pokémon di suatu area
-- [ ] Command `catch` untuk menangkap Pokémon
-- [ ] Command `inspect` untuk melihat detail Pokémon yang ditangkap
-- [ ] Command `pokedex` untuk menampilkan daftar Pokémon yang ditangkap
+- [x] Integrasi PokeAPI (HTTP client)
+- [x] Command `map` dan `mapb` untuk menelusuri location areas
+- [x] Command `explore` untuk melihat Pokémon di suatu area
+- [x] Command `catch` untuk menangkap Pokémon
+- [x] Command `inspect` untuk melihat detail Pokémon yang ditangkap
+- [x] Command `pokedex` untuk menampilkan daftar Pokémon yang ditangkap
