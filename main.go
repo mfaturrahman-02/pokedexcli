@@ -1,5 +1,9 @@
 package main
 
 func main() {
-	startRepl()
+	cfg := &config{
+		commands:      getCommands(),
+		caughtPokemon: make(map[string]Pokemon),
+	}
+	startRepl(cfg)
 }
